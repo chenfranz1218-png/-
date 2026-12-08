@@ -1,0 +1,8 @@
+{
+  "name": "計概知識王",
+  "description": "結合計算機概論教材與段位升級機制的即時對戰問答網頁遊戲，支援難度解鎖、AI 對手配對與賽後觀念詳解。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
